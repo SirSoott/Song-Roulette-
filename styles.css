@@ -1,0 +1,147 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: #f4f4f7;
+  color: #1f1f1f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 32px clamp(16px, 4vw, 56px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.app__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.app__header h1 {
+  margin: 0;
+  font-size: clamp(24px, 4vw, 36px);
+}
+
+.icon-button {
+  border: 1px solid #d5d6dc;
+  background: #fff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.icon-button:hover,
+.icon-button:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.settings {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid #e3e3ea;
+  box-shadow: 0 8px 24px rgba(15, 15, 30, 0.04);
+}
+
+.settings__row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.settings label {
+  font-weight: 600;
+}
+
+.settings select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #c7c9d3;
+  background: #fafafa;
+  font-size: 14px;
+}
+
+.app__main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  flex: 1;
+  justify-content: center;
+}
+
+.hint {
+  color: #575a6b;
+  margin: 0;
+}
+
+.song-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f3f4ff 100%);
+  border-radius: 24px;
+  padding: 32px clamp(20px, 5vw, 48px);
+  box-shadow: 0 16px 40px rgba(30, 30, 80, 0.12);
+  min-width: min(540px, 90vw);
+}
+
+.song-card__title {
+  margin: 0;
+  font-size: clamp(22px, 4vw, 32px);
+}
+
+.song-card__meta {
+  margin: 12px 0 0;
+  color: #4a4d60;
+  font-weight: 500;
+}
+
+.primary-button {
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 999px;
+  border: none;
+  background: #6c4df6;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(108, 77, 246, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button:hover,
+.primary-button:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px rgba(108, 77, 246, 0.4);
+}
+
+.status {
+  min-height: 24px;
+  color: #3c3f4f;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .settings__row {
+    grid-template-columns: 1fr;
+  }
+
+  .settings label {
+    font-size: 14px;
+  }
+}
