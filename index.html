@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Song Roulette</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app__header">
+        <h1>Song Roulette</h1>
+        <button id="settingsToggle" class="icon-button" aria-expanded="false" aria-controls="settingsPanel">
+          ⚙️ Settings
+        </button>
+      </header>
+
+      <section id="settingsPanel" class="settings" hidden>
+        <div class="settings__row">
+          <label for="genreSelect">Genre</label>
+          <select id="genreSelect"></select>
+        </div>
+        <div class="settings__row">
+          <label for="artistSelect">Artist</label>
+          <select id="artistSelect"></select>
+        </div>
+        <div class="settings__row">
+          <label for="albumSelect">Album</label>
+          <select id="albumSelect"></select>
+        </div>
+      </section>
+
+      <main class="app__main">
+        <p class="hint">Click the button to spin for a new song.</p>
+        <div id="songCard" class="song-card">
+          <h2 class="song-card__title">Ready to spin?</h2>
+          <p class="song-card__meta">Choose your filters from settings.</p>
+        </div>
+        <button id="spinButton" class="primary-button">Spin Song</button>
+        <p id="statusMessage" class="status" aria-live="polite"></p>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
